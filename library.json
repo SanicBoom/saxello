@@ -43,5 +43,109 @@
     "vibrato_susvb_mainspirit_ds5_vl2_rr1": "vibrato/BrettSaxello_SusVB_MainSpirit_D#5_vl2_rr1.wav",
     "vibrato_susvb_mainspirit_fs3_vl2_rr1": "vibrato/BrettSaxello_SusVB_MainSpirit_F#3_vl2_rr1.wav",
     "vibrato_susvb_mainspirit_fs4_vl2_rr1": "vibrato/BrettSaxello_SusVB_MainSpirit_F#4_vl2_rr1.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "A#2",
+      "sample": "vibrato_susvb_mainspirit_as2_vl2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A#2",
+      "sample": "nonvibrato_susnv_mainspirit_as2_vl3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D3",
+      "sample": "vibrato_susvb_mainspirit_d3_vl2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D3",
+      "sample": "nonvibrato_susnv_mainspirit_d3_vl3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F#3",
+      "sample": "vibrato_susvb_mainspirit_fs3_vl2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F#3",
+      "sample": "nonvibrato_susnv_mainspirit_fs3_vl3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A#3",
+      "sample": "staccato_stcts_mainspirit_as3_vl1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A#3",
+      "sample": "vibrato_susvb_mainspirit_as3_vl2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A#3",
+      "sample": "nonvibrato_susnv_mainspirit_as3_vl3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "vibrato_susvb_mainspirit_d4_vl2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D4",
+      "sample": "nonvibrato_susnv_mainspirit_d4_vl3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F#4",
+      "sample": "vibrato_susvb_mainspirit_fs4_vl2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F#4",
+      "sample": "nonvibrato_susnv_mainspirit_fs4_vl3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A#4",
+      "sample": "vibrato_susvb_mainspirit_as4_vl2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A#4",
+      "sample": "nonvibrato_susnv_mainspirit_as4_vl3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D#5",
+      "sample": "vibrato_susvb_mainspirit_ds5_vl2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E5",
+      "sample": "nonvibrato_susnv_mainspirit_e5_vl3_rr1",
+      "loVel": 64,
+      "hiVel": 127
+    }
+  ]
 }
